@@ -13,9 +13,9 @@ authors:
   - Cewu Lu
   - Yanwei Li
 
-# Website announcement date.
-date: '2026-11-27T00:00:00+08:00'
-publishDate: '2026-11-27T00:00:00+08:00'
+# Release date.
+date: '2026-11-11T00:00:00+08:00'
+publishDate: '2026-11-11T00:00:00+08:00'
 publication_types: ['article']
 publication: '*arXiv preprint arXiv:2611.12870*'
 publication_short: '*arXiv 2026*'

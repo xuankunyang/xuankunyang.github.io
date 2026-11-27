@@ -1,7 +1,7 @@
 ---
 title: '🌐 We have released SWAM'
 summary: 'Our new work **SWAM: Scaling World Action Models with Cross-Modal Alignment** is now available. Explore the [project page](https://char-lotte-xia.github.io/swam-official/), read the [paper](https://arxiv.org/abs/2611.12870), and check out the [code](https://github.com/shaaaaron/SWAM)!'
-date: 2026-11-27
+date: 2026-11-11
 authors:
   - admin
 tags:
