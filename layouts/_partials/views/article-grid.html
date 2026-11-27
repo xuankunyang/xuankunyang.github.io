@@ -15,7 +15,8 @@
 
 {{ $section := $item.Section | default $item.Type }}
 {{ $anchor := $item.Params.image.focal_point | default "Center" }}
-{{ $fill_image := .config.fill_image | default true }}
+{{ $fill_image := true }}
+{{ if isset .config "fill_image" }}{{ $fill_image = .config.fill_image }}{{ end }}
 {{ $cta := i18n "read_more" | default "Read more" }}
 {{ if eq $section "project" }}{{ $cta = "View project" }}{{ end }}
 {{ if eq $section "publication" }}{{ $cta = "View publication" }}{{ end }}

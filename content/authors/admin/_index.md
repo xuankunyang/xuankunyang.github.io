@@ -54,9 +54,8 @@ profiles:
     url: https://orcid.org/my-orcid?emailVerified=true&orcid=0009-0001-0763-5776
 
 interests:
-  - Foundation Models
-  - Embodied Intelligence
-  - Deep Learning Theory
+  - Agentic Robotics
+  - Agentic Video Generation
 
 education:
   - area: BEng Artificial Intelligence
@@ -201,6 +200,5 @@ languages:
 
 I am currently studying for my undergraduate degree in Shanghai Jiao Tong University, majoring in artificial intelligence.
 I am fortunate to be advised by [Prof. Yanwei Li](https://yanwei-li.com) at the School of Artificial Intelligence.
-My areas of interest are: foundation models, embodied intelligence, and deep learning theory.
-<!-- I am currently working on Model Merging and visual token prune for MLLMs. -->
+My future research will focus on agentic robotics and agentic video generation.
 If you have the same interests or hobbies, let's be friends!

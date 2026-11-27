@@ -25,9 +25,12 @@ sections:
       title: '📚 My Research'
       subtitle: ''
       text: |-
-        I have previously worked on PEFT (parameter-efficient fine-tuning), model merging, and visual token pruning for MLLMs.
+        Going forward, my research will focus on **Agentic Robotics** and **Agentic Video Generation**.
 
-        I am now moving toward foundation models and embodied intelligence, and I am equally interested in the deep learning theory that underpins them.
+        - **Agentic Robotics:** I am interested in robots that connect perception, planning, and action in a closed loop, learning from interaction and adapting to feedback to carry out complex tasks.
+        - **Agentic Video Generation:** I aim to explore agents that plan, generate, evaluate, and refine videos toward a given goal, with an emphasis on controllability and consistency.
+
+        These directions build on my experience with world action models, PEFT (parameter-efficient fine-tuning), model merging, and visual token pruning for MLLMs.
 
         Feel free to reach out to collaborate! 😃
     design:
