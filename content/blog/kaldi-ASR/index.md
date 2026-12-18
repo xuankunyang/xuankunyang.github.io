@@ -1,6 +1,6 @@
 ---
-title: 🎙️ Auto Speech Recognition
-summary: I dove into the world of Automatic Speech Recognition (ASR) by building a Large Vocabulary Continuous Speech Recognition (LVCSR) system using the Kaldi toolkit.
+title: Automatic Speech Recognition
+summary: Training and evaluating a Kaldi speech recognizer on AISHELL.
 date: 2025-06-25
 authors:
   - admin
@@ -19,9 +19,8 @@ commentable: true
 
 Hello everyone! Recently, I dove into the world of Automatic Speech Recognition (ASR) by building a Large Vocabulary Continuous Speech Recognition (LVCSR) system using the Kaldi toolkit. I based my project on the open-source example recipe from Kaldi's [s5](https://github.com/SpringNuance/kaldi-ASR/tree/master/egs/mini_librispeech/s5) directory, tailored for Mandarin Chinese speech recognition using the AISHELL dataset. 
 
-In this blog post, I'll share my journey, from data preparation to model training, the challenges I faced, and the results I achieved. If you're interested in ASR or just curious about speech tech, stick around! 🚀
 
-For Chinese report, please see [this](/uploads/ASR.pdf) article.
+[Read the report in Chinese (PDF)](/uploads/ASR.pdf).
 
 ### Project Overview
 
@@ -129,9 +128,3 @@ For SAT models, Speaker-Adaptive Decoding (SA) outperforms Speaker-Independent (
 | tri5a | SA       | 21.69  | 12.13  |
 
 Best performance: CER = 12.13%, WER = 21.69% with tri5a (SA-decoding).
-
-### Final Thoughts
-
-This project was a fantastic learning experience, demystifying ASR pipelines and Kaldi's internals. GMM-HMM provides a strong baseline, but I'm excited to explore DNN-based models next for even better accuracy. If you're starting with Kaldi, focus on debugging scripts and resource allocation—it's worth it!
-
-Have questions or tips? Drop a comment below. **Thanks for reading!** ❤️

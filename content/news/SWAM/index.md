@@ -1,6 +1,6 @@
 ---
-title: '🌐 We have released SWAM'
-summary: 'Our new work **SWAM: Scaling World Action Models with Cross-Modal Alignment** is now available. Explore the [project page](https://char-lotte-xia.github.io/swam-official/), read the [paper](https://arxiv.org/abs/2611.12870), and check out the [code](https://github.com/shaaaaron/SWAM)!'
+title: 🌐 SWAM released
+summary: 'Scaling World Action Models with Cross-Modal Alignment · [Paper](https://arxiv.org/abs/2611.12870) · [Project](https://char-lotte-xia.github.io/swam-official/) · [Code](https://github.com/shaaaaron/SWAM)'
 date: 2026-11-11
 authors:
   - admin
@@ -18,5 +18,3 @@ SWAM studies how to preserve language–video alignment acquired during video pr
 - 🌐 [Project page](https://char-lotte-xia.github.io/swam-official/)
 - 📄 [Paper on arXiv](https://arxiv.org/abs/2611.12870)
 - ⭐ [Code on GitHub](https://github.com/shaaaaron/SWAM)
-
-Thanks to all our collaborators! If you find our work useful, welcome to try it and star the repository.

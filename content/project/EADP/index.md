@@ -1,4 +1,5 @@
 ---
+featured: true
 title: EADP
 date: 2026-06-18
 url: /project/EADP/

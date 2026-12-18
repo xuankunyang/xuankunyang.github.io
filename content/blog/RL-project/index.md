@@ -1,6 +1,6 @@
 ---
-title: Comprehensive Reinforcement Learning Framework for Atari and MuJoCo
-summary: This project implements a comprehensive Reinforcement Learning framework capable of solving both discrete control tasks (Atari games using DQN) and continuous control tasks (MuJoCo robotics using PPO). It is designed for modularity, scalability, and ease of experimentation, featuring automated parallel training, configuration-driven evaluation, and robust headless visualization support.
+title: Reinforcement Learning for Atari and MuJoCo
+summary: Comparing DQN variants on Atari and PPO for continuous control in MuJoCo.
 date: 2026-01-18
 authors:
   - admin
@@ -26,7 +26,7 @@ design:
 
 ---
 ### Preface
-This blog was directly converted from the corresponding PDF, for a better reading experience, please read the [PDF](/uploads/RL_report.pdf).
+[Read the full report (PDF)](/uploads/RL_report.pdf).
 
 ### Introduction {#introduction .unnumbered}
 

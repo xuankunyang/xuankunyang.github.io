@@ -37,6 +37,7 @@ abstract: Visual token pruning is a crucial strategy for accelerating Vision-Lan
 summary: Entropy-aware dense visual token pruning for efficient vision-language models.
 
 tags:
+  - EADP
   - Visual Token Pruning
   - Vision-Language Models
   - Efficient Inference

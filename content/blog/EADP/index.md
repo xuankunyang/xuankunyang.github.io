@@ -1,6 +1,7 @@
 ---
+featured: true
 title: "EADP: Entropy-Aware Dense Visual Token Pruning"
-summary: "A blog-style overview of our ECCV 2026 work on efficient visual token pruning for vision-language models."
+summary: How spatial entropy helps identify which visual tokens matter for a given instruction.
 date: 2026-06-30
 url: /blog/EADP/
 authors:
@@ -93,7 +94,7 @@ We have released the repository here:
 git clone https://github.com/SJTU-DeepVisionLab/EADP.git
 ```
 
-If this work is useful to you, please consider giving the repo a star: [EADP](https://github.com/SJTU-DeepVisionLab/EADP)
+
 
 ### Citation
 

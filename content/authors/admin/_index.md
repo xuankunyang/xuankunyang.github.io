@@ -10,9 +10,6 @@ chinese_name: 杨炫锟
 first_name: Xuankun
 last_name: Yang
 
-# Status emoji
-status:
-  icon: 😶‍🌫️
 
 # Is this the primary user of the site?
 superuser: true
@@ -35,7 +32,7 @@ profiles:
     url: 'mailto:kk-dao@sjtu.edu.cn'
     label: E-mail Me
   - icon: brands/x
-    url: https://x.com/XuanKun70127
+    url: https://x.com/XuankunYang
   # - icon: brands/instagram
   #   url: https://www.instagram.com/
   - icon: brands/github
@@ -46,24 +43,18 @@ profiles:
     url: https://www.linkedin.com/in/%E7%82%AB%E9%94%9F-%E6%9D%A8-5bb877365/
   - icon: brands/xhs
     url: https://www.xiaohongshu.com/user/profile/6486f0e7000000001c02b45d
-  - icon: brands/zhihu
-    url: https://www.zhihu.com/people/allen-57-19-36
-  - icon: academicons/google-scholar
-    url: https://scholar.google.com/citations?view_op=new_articles&hl=en&imq=%E6%9D%A8%E7%82%AB%E9%94%9F&authuser=1#
   - icon: academicons/orcid
-    url: https://orcid.org/my-orcid?emailVerified=true&orcid=0009-0001-0763-5776
+    url: https://orcid.org/0009-0001-0763-5776
 
 interests:
   - Agentic Robotics
   - Agentic Video Generation
 
 education:
-  - area: BEng Artificial Intelligence
+  - area: BEng in Artificial Intelligence
     institution: Shanghai Jiao Tong University
     date_start: 2023-09-01
     date_end: ''
-    summary: |
-      Focused on basic courses, continued to expand my interests and hobbies, read widely, and conducted scientific research that I was interested in.
     button:
       text: Download CV
       url: /uploads/CV.pdf
@@ -92,37 +83,28 @@ education:
 # Reverse chronological: the resume block renders these in the order written
 # and does not sort, so new entries go at the TOP, not the bottom.
 work:
-  - position: Research Assistant
-    company_name: M³ Lab, SJTU School of Artificial Intelligence
-    company_url: ''
-    company_logo: ''
-    date_start: 2026-06-01
+  - position: Research Intern
+    company_name: Noematrix
+    date_start: 2026-11-01
     date_end: ''
+  - position: Research Assistant
+    company_name: M³ Lab, School of Artificial Intelligence, SJTU
+    date_start: 2026-06-01
+    date_end: 2026-11-01
     summary: |
-      Responsibilities include:
-      - Research on World Action Models, and their deployment on real robots
-      - Research on foundation video generation models
-  - position: Research Internship
-    company_name: SJTU-Artificial Intelligence Institute DeepVision Lab
-    company_url: ''
-    company_logo: ''
+      Studied world action models and their deployment on physical robots, as well as foundation models for video generation.
+  - position: Research Intern
+    company_name: DeepVision Lab, Artificial Intelligence Institute, SJTU
     date_start: 2024-10-01
     date_end: 2026-07-01
     summary: |
-      Responsibilities include:
-      - Research on PEFT(Parameter-Efficient-Fine-Tuning)
-      - Research on Model Merging
-      - Research on Visual Token Prune for MLLMs
-  - position: Summer Research Internship
-    company_name: SJTU-Artificial Intelligence Institute DeepVision Lab
-    company_url: ''
-    company_logo: ''
+      Worked on parameter-efficient fine-tuning (PEFT), model merging, and visual token pruning for multimodal large language models.
+  - position: Summer Research Intern
+    company_name: DeepVision Lab, Artificial Intelligence Institute, SJTU
     date_start: 2024-07-01
     date_end: 2024-09-01
     summary: |
-      Responsibilities include:
-      - Computer Vision
-      - Learned to read papers and reproduced basic computer vision algorithms
+      Reproduced and evaluated classical computer vision algorithms.
 
 # Skills
 # Add your own SVG icons to `assets/media/icons/`
@@ -198,7 +180,6 @@ languages:
 
 ## About Me
 
-I am currently studying for my undergraduate degree in Shanghai Jiao Tong University, majoring in artificial intelligence.
-I am fortunate to be advised by [Prof. Yanwei Li](https://yanwei-li.com) at the School of Artificial Intelligence.
-My future research will focus on agentic robotics and agentic video generation.
-If you have the same interests or hobbies, let's be friends!
+I am an undergraduate student in Artificial Intelligence at Shanghai Jiao Tong University (SJTU), advised by [Prof. Yanwei Li](https://yanwei-li.com) at the School of Artificial Intelligence. I am currently a research intern at Noematrix.
+
+My previous work spans world action models (WAMs), parameter-efficient fine-tuning, model merging, and visual token pruning for multimodal large language models.

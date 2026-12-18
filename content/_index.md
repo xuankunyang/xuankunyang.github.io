@@ -14,25 +14,15 @@ sections:
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: admin
       text: ""
-      # Show a call-to-action button under your biography? (optional)
-      # button:
-      #   text: Download CV
-      #   url: uploads/pesudoresume.pdf
     design:
       css_class: research-hero
   - block: markdown
     content:
-      title: '📚 My Research'
+      title: 'Research'
       subtitle: ''
       text: |-
-        Going forward, my research will focus on **Agentic Robotics** and **Agentic Video Generation**.
-
-        - **Agentic Robotics:** I am interested in robots that connect perception, planning, and action in a closed loop, learning from interaction and adapting to feedback to carry out complex tasks.
-        - **Agentic Video Generation:** I aim to explore agents that plan, generate, evaluate, and refine videos toward a given goal, with an emphasis on controllability and consistency.
-
-        These directions build on my experience with world action models, PEFT (parameter-efficient fine-tuning), model merging, and visual token pruning for MLLMs.
-
-        Feel free to reach out to collaborate! 😃
+        - **Agentic Robotics.** How can robots use feedback from their surroundings to revise a plan as they act?
+        - **Agentic Video Generation.** How can agents evaluate and refine generated videos while keeping scenes consistent across time?
     design:
       columns: '1'
       css_class: research-overview
@@ -76,7 +66,7 @@ sections:
       # Page type to display. E.g. post, talk, publication...
       page_type: news
       # Choose how many pages you would like to display (0 = all pages)
-      count: 0
+      count: 5
       # Filter on criteria
       filters:
         author: ""
@@ -97,12 +87,19 @@ sections:
       # Reduce spacing
       spacing:
         padding: [0, 0, 0, 0]
-  # Education and Experience used to live on their own `/experience/` page. They
-  # are short enough that a separate page was mostly navigation overhead, so the
-  # block now runs inline here, straight after the news. The nav item still says
-  # "Experience" and points at `/#experience`, which is the id on the Experience
-  # group inside the block (see `resume-experience/block.html`) -- not on the
-  # section wrapper, so the jump skips past Education and lands where it says.
+  - block: collection
+    id: selected-publications
+    content:
+      title: Selected Publications
+      count: 0
+      filters:
+        folders: [publication]
+        tags: [EADP]
+    design:
+      view: article-grid
+      fill_image: false
+      columns: 1
+      css_class: publications-index
   - block: resume-experience
     id: resume
     content:

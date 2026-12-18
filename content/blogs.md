@@ -12,15 +12,25 @@ sections:
   - block: collection
     id: blogs
     content:
-      title: Selected Blogs
-      text: I like sharing technical details. Here are a selection of blogs I wrote over the years.
-      count: 4
+      title: Research Notes
+      count: 0
       filters:
-        folders:
-          - blog
+        featured_only: true
+        folders: [blog]
     design:
       view: article-grid
       fill_image: false
       columns: 2
+      css_class: blogs-index
+  - block: collection
+    id: coursework
+    content:
+      title: Coursework
+      count: 0
+      filters:
+        exclude_featured: true
+        folders: [blog]
+    design:
+      view: coursework
       css_class: blogs-index
 ---

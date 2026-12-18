@@ -1,6 +1,6 @@
 ---
-title: 🎙️ Voice Activity Detection
-summary: I conducted extensive experiments comparing frame division methods and model performances, with rich visualizations.
+title: Voice Activity Detection
+summary: Comparing audio framing strategies and classifiers for detecting speech.
 date: 2025-05-15
 authors:
   - admin
@@ -17,9 +17,9 @@ commentable: true
 
 ## Summary
 
-🎯 **Voice Activity Detection (VAD)**, or voice endpoint detection, identifies time segments in an audio signal containing speech. This is a critical preprocessing step for automatic speech recognition (ASR) and voice wake-up systems. This project lays the groundwork for my upcoming ASR project 🤭.
+**Voice Activity Detection (VAD)**, or voice endpoint detection, identifies time segments in an audio signal containing speech. This is a critical preprocessing step for automatic speech recognition (ASR) and voice wake-up systems. This project lays the groundwork for my upcoming ASR project .
 
-📈 **Workflow Overview**:
+**Workflow Overview**:
 The VAD pipeline processes a speech signal as follows:
 1. **Preprocessing**: Apply pre-emphasis to enhance high-frequency components.
 2. **Framing**: Segment the signal into overlapping frames with frame-level labels.
@@ -28,10 +28,10 @@ The VAD pipeline processes a speech signal as follows:
 5. **Binary Classification**: Train models (DNN, Logistic Regression, Linear SVM, GMM) to classify frames as speech or non-speech.
 6. **Time-Domain Restoration**: Convert frame-level predictions to time-domain speech segments.
 
-🍻 **Project Highlights**:
-I conducted extensive experiments comparing frame division methods (frame length and shift) and model performances, with rich visualizations. For details, see the report in `vad/latex/`. If you're interested in voice technologies, let's connect!
+**Project Highlights**:
+I compared classifiers across different frame lengths and shifts.
 
-For Chinese report, please see [this](/uploads/VAD.pdf) article.
+[Read the report in Chinese (PDF)](/uploads/VAD.pdf).
 
 ## Methodology
 
@@ -205,7 +205,3 @@ Licensed under the MIT License. See [LICENSE](https://github.com/xuankunyang/Voi
 
 ## Contact
 Reach out via [email](kk-dao@sjtu.edu.cn) or GitHub issues.
-
-
-
-# **Happy coding!** 🚀

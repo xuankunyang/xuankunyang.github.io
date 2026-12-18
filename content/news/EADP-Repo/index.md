@@ -1,6 +1,6 @@
 ---
-title: 🌟 We have open-sourced the EADP repository
-summary: Our ECCV 2026 work EADP is now available on GitHub. Welcome to try it, use it, and star the repo!
+title: 🌟 EADP code released
+summary: 'The [repository](https://github.com/SJTU-DeepVisionLab/EADP) and [method overview](/blog/EADP/) are available.'
 date: 2026-06-30
 authors:
   - admin
@@ -14,12 +14,4 @@ image:
 
 ---
 
-### The EADP repository is now public!
-
-Our ECCV 2026 work **EADP: Entropy-Aware Dense Visual Token Pruning** has been open-sourced:
-
-[https://github.com/SJTU-DeepVisionLab/EADP](https://github.com/SJTU-DeepVisionLab/EADP)
-
-If you find it useful, welcome to try it and give the repo a star.
-
-More details are available in the [blog post](/blog/EADP/) and [project page](/project/EADP/).
+The [repository](https://github.com/SJTU-DeepVisionLab/EADP) and [method overview](/blog/EADP/) are available.

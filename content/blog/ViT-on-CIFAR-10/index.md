@@ -1,6 +1,6 @@
 ---
-title: 🧩 ViT on CIFAR-10
-summary: This project is a complete implementation of Vision Transformer (ViT) applied to small-scale datasets (especially CIFAR-10), including extensive exploration.
+title: ViT on CIFAR-10
+summary: Training a Vision Transformer on CIFAR-10 and analyzing attention across layers.
 date: 2025-05-31
 authors:
   - admin
@@ -29,9 +29,9 @@ design:
 
 ### Preface
 
-I must admit that this was a difficult task with a huge workload, but fortunately I had my partner [JunjieYu28](https://github.com/JunjieYu28). I would like to thank him for his contributions in data augmentation, parameter tuning, and report cooperation. 🎉
+[JunjieYu28](https://github.com/JunjieYu28) contributed to data augmentation, hyperparameter tuning, and the report.
 
-For Chinese report, please see [this](/uploads/ViT_cleared.pdf) article.
+[Read the report in Chinese (PDF)](/uploads/ViT_cleared.pdf).
 
 In order to see each chart clearly, please adjust the mode to **light** mode in the upper right corner. ↗️
 

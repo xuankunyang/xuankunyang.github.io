@@ -1,0 +1,6 @@
+{{ $item := .item }}
+<a class="course-row" href="{{ $item.Params.external_link | default $item.RelPermalink }}">
+  <time datetime="{{ $item.Date.Format "2006-01-02" }}">{{ $item.Date.Format "Jan 2006" }}</time>
+  <span>{{ $item.Title }}</span>
+  <span aria-hidden="true">{{ if $item.Params.external_link }}↗{{ else }}→{{ end }}</span>
+</a>

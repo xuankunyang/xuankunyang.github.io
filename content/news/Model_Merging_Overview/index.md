@@ -1,6 +1,6 @@
 ---
-title: 🚀 I recently wrote a overview article about **Model Merging**
-summary: ✍️ I recently wrote a overview article about **Model Merging**, covering nearly 30 methods with detailed mathematical derivations.
+title: 🚀 An overview of model merging
+summary: 'The [survey](/uploads/Model_Merging_Overview.pdf) compares nearly 30 methods across four families of model merging techniques.'
 date: 2025-09-01
 authors:
   - admin
@@ -12,4 +12,4 @@ image:
 
 ---
 
-### Please refer to [this](/uploads/Model_Merging_Overview.pdf) ariticle for details.
+The [survey](/uploads/Model_Merging_Overview.pdf) compares nearly 30 methods across four families of model merging techniques.

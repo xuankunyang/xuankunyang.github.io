@@ -1,6 +1,6 @@
 ---
-title: 🏅 Selected as an Outstanding Camper at the SAI Summer Camp
-summary: I was selected as an Outstanding Camper at the 2026 Summer Camp of the School of Artificial Intelligence, SJTU.
+title: 🏅 Outstanding Camper at SJTU
+summary: 'Selected at the 2026 Summer Camp of the School of Artificial Intelligence.'
 date: 2026-08-06
 authors:
   - admin

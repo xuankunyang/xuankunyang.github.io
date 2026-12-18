@@ -7,6 +7,9 @@
 {{ end }}
 
 {{ $resource := partial "functions/get_featured_image.html" $item }}
+{{ with $item.Params.image_source }}
+  {{ with site.GetPage . }}{{ $resource = partial "functions/get_featured_image.html" . }}{{ end }}
+{{ end }}
 {{ if not $resource }}
   {{ with $item.Resources.ByType "image" }}
     {{ $resource = index . 0 }}

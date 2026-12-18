@@ -48,7 +48,7 @@
               </p>
               <h3>{{ index . $group.title_key }}</h3>
               <p class="resume-entry__place">{{ index . $group.place_key }}</p>
-              <div class="resume-entry__summary prose dark:prose-invert">{{ .summary | $page.RenderString }}</div>
+              {{ with .summary }}<div class="resume-entry__summary prose dark:prose-invert">{{ . | $page.RenderString }}</div>{{ end }}
               {{ with .button }}<a class="resume-entry__link" href="{{ .url }}" target="_blank" rel="noopener">{{ .text }}</a>{{ end }}
             </article>
           {{ end }}

@@ -68,7 +68,7 @@
       <img
         src="{{ $avatar_large.RelPermalink }}"
         srcset="{{ $avatar_small.RelPermalink }} {{ $avatar_small.Width }}w, {{ $avatar_large.RelPermalink }} {{ $avatar_large.Width }}w"
-        sizes="(max-width: 899px) 10rem, 18rem"
+        sizes="(max-width: 899px) 10rem, (min-width: 64rem) 310px, 18rem"
         width="{{ $avatar_large.Width }}"
         height="{{ $avatar_large.Height }}"
         alt="{{ $person_page.Title }}"
@@ -82,15 +82,6 @@
       <div class="profile-bio prose dark:prose-invert">
         {{ . }}
       </div>
-    {{ end }}
-
-    {{ with $person.interests }}
-      <aside class="profile-interests">
-        <h2>Research interests</h2>
-        <ul>
-          {{ range . }}<li>{{ . }}</li>{{ end }}
-        </ul>
-      </aside>
     {{ end }}
 
     {{ with $block.content.button }}

@@ -1,5 +1,5 @@
 ---
-title: RL-Project
+title: Reinforcement Learning for Atari and MuJoCo
 date: 2026-01-18
 external_link: https://github.com/xuankunyang/RL-Project
 tags:
@@ -8,7 +8,7 @@ tags:
   - Proximal Policy Optimization
 ---
 
-# RL-Project: Comprehensive Reinforcement Learning Framework for Atari and MuJoCo
+
 
 This project implements a comprehensive Reinforcement Learning framework capable of solving both discrete control tasks (Atari games using DQN) and continuous control tasks (MuJoCo robotics using PPO). It is designed for modularity, scalability, and ease of experimentation, featuring automated parallel training, configuration-driven evaluation, and robust headless visualization support.
 
