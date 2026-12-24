@@ -91,10 +91,11 @@ sections:
     id: selected-publications
     content:
       title: Selected Publications
+      order: asc
       count: 0
       filters:
         folders: [publication]
-        tags: [EADP]
+        tags: [EADP, SWAM]
     design:
       view: article-grid
       fill_image: false

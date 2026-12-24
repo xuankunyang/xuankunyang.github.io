@@ -25,6 +25,7 @@ featured: true
 external_link: 'https://char-lotte-xia.github.io/swam-official/'
 
 tags:
+  - SWAM
   - World Action Models
   - Robotics
   - Cross-Modal Alignment
